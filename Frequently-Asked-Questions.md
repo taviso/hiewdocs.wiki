@@ -15,3 +15,10 @@ Yes, but you might not need scripting. If you're trying to automate some repetit
 If you're trying to do some simple data manipulation (e.g. xor a block with an incrementing counter), the [crypt](https://taviso.github.io/hiewdocs/index.htm?query=crypt) feature allows simple x86-like scripts to manipulate data.
 
 If you really do need a script, then you can choose from Lua, Python, or others with a [HEM](http://www.hiew.ru/hem.html).
+
+### **Q.** Can I import names from IDA?
+
+Yes, Use `File->Produce File->Create Map File...`, then use the `NamesPeMap` [HEM](http://www.hiew.ru/hem.html).
+
+This is especially useful if you're trying to patch a binary you've reverse engineered.
+
