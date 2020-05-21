@@ -12,6 +12,6 @@ For example, imagine you're reverse engineering the saved data format of an appl
 
 Yes, but you might not need scripting. If you're trying to automate some repetitive tasks you can use [macros](https://taviso.github.io/hiewdocs/index.htm?query=recording%20a%20macro)!
 
-If you're trying to do some simple data manipulation (e.g. xor a block with an incrementing key), the [crypt](https://taviso.github.io/hiewdocs/index.htm?query=crypt) feature allows simple x86-like scripts to manipulate data.
+If you're trying to do some simple data manipulation (e.g. xor a block with an incrementing counter), the [crypt](https://taviso.github.io/hiewdocs/index.htm?query=crypt) feature allows simple x86-like scripts to manipulate data.
 
 If you really do need a script, then you can choose from Lua, Python, or others with a [HEM](http://www.hiew.ru/hem.html).
