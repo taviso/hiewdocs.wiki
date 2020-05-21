@@ -4,9 +4,11 @@ Common questions about using Hiew.
 
 #### ..templates?
 
-Even better than templates, hiew can use [Kaitai Struct](https://kaitai.io/) parsers, simply use the [Kiewtai](https://github.com/taviso/kiewtai) module. Kaitai is better than templates, because you can use the same parser to visualize the data you're reverse engineering **and** automatically generate a parser for your project in the language of your choice.
+Even better than templates: Hiew can use [Kaitai Struct](https://kaitai.io/) parsers, simply install the [Kiewtai](https://github.com/taviso/kiewtai) module. Kaitai is better than templates, because the same parser can automatically generate code for your project in the language of your choice.
 
-For example, imagine you're reverse engineering the saved data format of an application, because you want to write a script to export the data into some other format. You can use Kaitai to document the format as you're analyzing it, and then automatically generate the code so that your script can easily parse the file. Kaitai can generate the code for many popular languages, just add it to your project!
+For example, if you're reverse engineering the saved data format of an application, you can use Kaitai to document the format as you're analyzing it, and then automatically generate the code to parse the file, just add it to your project!
+
+As of this writing, Kaitai can generate code for C++, C#, Java, JavaScript, Perl, PHP, Python and Ruby.
 
 #### ..scripting?
 
